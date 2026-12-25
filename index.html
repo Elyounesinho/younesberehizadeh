@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Younes Berehi Zadeh — Independent researcher in algorithmic trading and quantitative finance.">
+  <meta name="theme-color" content="#090d14">
+  <title>Younes Berehi Zadeh — Quantitative Finance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="site-wrap">
+    <header class="header">
+      <a class="brand" href="#home"><span class="brand-mark">Y<span>.</span></span><span class="brand-name">YOUNES BEREHI ZADEH</span></a>
+      <nav>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#research" data-i18n="navResearch">Research</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <button id="langToggle" class="language" type="button">فارسی</button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="kicker"><span class="pulse"></span><span data-i18n="eyebrow">INDEPENDENT RESEARCHER · QUANTITATIVE FINANCE</span></div>
+          <h1 data-i18n="name">Younes Berehi Zadeh</h1>
+          <p class="headline" data-i18n="role">Algorithmic Trading <em>&</em> Quantitative Finance</p>
+          <p class="summary" data-i18n="intro">Researching systematic trading methods through pattern recognition, analog forecasting, and integrated risk management.</p>
+          <div class="actions">
+            <a class="primary-btn" href="#research" data-i18n="explore">Explore research <span>↗</span></a>
+            <a class="secondary-btn" href="mailto:berehizadeh.younes@gmail.com" data-i18n="contactMe">Contact me</a>
+          </div>
+          <div class="quick-facts">
+            <div><small data-i18n="focusLabel">CORE FOCUS</small><span data-i18n="focusValue">Systematic strategies · MT5 · MQL5 · Python</span></div>
+            <div><small data-i18n="marketsLabel">MARKETS</small><span data-i18n="marketsValue">Liquid instruments · Gold · Medium-term</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Abstract quantitative data visualization">
+          <div class="visual-top"><span>RESEARCH / 001</span><span class="live-dot">●</span></div>
+          <div class="chart-grid">
+            <svg viewBox="0 0 520 300" role="img" aria-label="Abstract market data curve">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6ce0c1" stop-opacity=".28"/><stop offset="1" stop-color="#6ce0c1" stop-opacity="0"/></linearGradient></defs>
+              <path class="chart-area" d="M0 245 C35 230 45 250 78 205 S125 220 153 170 S196 195 225 145 S268 170 298 112 S340 140 370 95 S414 120 440 65 S490 75 520 28 L520 300 L0 300Z"/>
+              <path class="chart-line" d="M0 245 C35 230 45 250 78 205 S125 220 153 170 S196 195 225 145 S268 170 298 112 S340 140 370 95 S414 120 440 65 S490 75 520 28"/>
+              <path class="chart-line secondary-line" d="M0 270 C48 260 65 270 105 238 S170 252 205 210 S275 225 315 180 S385 195 420 150 S480 158 520 125"/>
+              <circle cx="440" cy="65" r="5" class="chart-point"/><circle cx="440" cy="65" r="12" class="chart-ring"/>
+            </svg>
+            <div class="axis-labels"><span>DATA-DRIVEN</span><span>MODEL EVALUATION</span></div>
+          </div>
+          <div class="visual-bottom"><span>01 / PATTERN RECOGNITION</span><span>02 / RISK CONTROL</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-label"><span>01</span><p data-i18n="aboutLabel">PROFILE</p></div>
+        <div class="section-body">
+          <h2 data-i18n="aboutTitle">Research with a systematic perspective.</h2>
+          <p data-i18n="aboutText">Younes Berehi Zadeh is an independent researcher in algorithmic trading and quantitative finance. He designs and evaluates trading systems based on pattern recognition and analog forecasting, with integrated risk management.</p>
+          <p data-i18n="aboutText2">His work includes decision engines, Expert Advisors for MetaTrader 5, and custom backtesting tools built with MQL5 and Python. He focuses on liquid instruments, including gold, on medium-term timeframes.</p>
+        </div>
+      </section>
+
+      <section class="section research" id="research">
+        <div class="section-label"><span>02</span><p data-i18n="researchLabel">METHODOLOGY</p></div>
+        <div class="section-body">
+          <h2 data-i18n="researchTitle">Evidence over curve-fitting.</h2>
+          <p class="section-lead" data-i18n="researchIntro">A disciplined research process prioritizes robustness, independent evaluation, and reproducible results.</p>
+          <div class="principle-grid">
+            <article class="principle-card"><span>01 / VALIDATION</span><h3 data-i18n="p1Title">Out-of-sample testing</h3><p data-i18n="p1Text">Assessing strategy performance on unseen data beyond the development sample.</p></article>
+            <article class="principle-card"><span>02 / ROBUSTNESS</span><h3 data-i18n="p2Title">Overfitting control</h3><p data-i18n="p2Text">Controlling model complexity and challenging assumptions under varied conditions.</p></article>
+            <article class="principle-card"><span>03 / TRANSPARENCY</span><h3 data-i18n="p3Title">Reproducibility</h3><p data-i18n="p3Text">Building transparent workflows and repeatable research procedures.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section toolkit">
+        <div class="section-label"><span>03</span><p data-i18n="toolsLabel">TOOLKIT</p></div>
+        <div class="section-body">
+          <h2 data-i18n="toolsTitle">Methods & technologies</h2>
+          <div class="chips">
+            <span>Algorithmic Trading</span><span>Quantitative Finance</span><span>Pattern Recognition</span><span>Analog Forecasting</span><span>Risk Management</span><span>MetaTrader 5</span><span>MQL5</span><span>Python</span><span>Backtesting</span><span>XAUUSD / Gold</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-panel" id="contact">
+        <div class="contact-intro"><span class="overline" data-i18n="contactLabel">04 / GET IN TOUCH</span><h2 data-i18n="contactTitle">Open to thoughtful<br>research conversations.</h2><p data-i18n="contactText">For research discussions, technical collaboration, or professional inquiries.</p></div>
+        <div class="contact-list">
+          <a href="mailto:berehizadeh.younes@gmail.com"><span>Email</span><b>↗</b></a>
+          <a href="https://www.linkedin.com/in/younes-berehizadeh" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>↗</b></a>
+          <a href="#" id="orcidLink"><span>ORCID <small data-i18n="orcidNote">Add profile link</small></span><b>↗</b></a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Younes Berehi Zadeh</span><span data-i18n="footer">Independent research · Quantitative finance</span><a href="#home" data-i18n="top">Back to top ↑</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
